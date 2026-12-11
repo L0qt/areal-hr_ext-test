@@ -11,10 +11,10 @@
 
 Структура проекта
 
-areal-hr-test-2025/
-├── api/                  # Backend (NestJS)
-├── app/                  # Frontend (Vue + Quasar)
-├── containers/           # Dockerfile'ы
-├── docs/                 # Документация и схемы
-├── .env.example
-└── README.md
+* **areal-hr-test-2025/**
+  * `api/` — Backend (NestJS)
+  * `app/` — Frontend (Vue + Quasar)
+  * `containers/` — Dockerfile
+  * `docs/` — Документация и схемы
+  * `.env.example`
+  * `README.md`
