@@ -130,10 +130,10 @@
         <mxCell id="emp-5" parent="employees" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="birth_date (DATE)" vertex="1">
           <mxGeometry height="26" width="250" y="130" as="geometry" />
         </mxCell>
-        <mxCell id="emp-6" parent="employees" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="passport_series (VARCHAR)" vertex="1">
+        <mxCell id="emp-6" parent="employees" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="passport_series (CHAR(4))" vertex="1">
           <mxGeometry height="26" width="250" y="156" as="geometry" />
         </mxCell>
-        <mxCell id="emp-7" parent="employees" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="passport_number (VARCHAR)" vertex="1">
+        <mxCell id="emp-7" parent="employees" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="passport_number (CHAR(6))" vertex="1">
           <mxGeometry height="26" width="250" y="182" as="geometry" />
         </mxCell>
         <mxCell id="emp-8" parent="employees" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="passport_issued_date (DATE)" vertex="1">
@@ -173,7 +173,7 @@
           <mxGeometry height="26" width="250" y="484" as="geometry" />
         </mxCell>
         <mxCell id="hr_operations" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="hr_operations" vertex="1">
-          <mxGeometry height="230" width="220" x="340" y="330" as="geometry" />
+          <mxGeometry height="286" width="220" x="340" y="330" as="geometry" />
         </mxCell>
         <mxCell id="hr-1" parent="hr_operations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="id (UUID) [PK]" vertex="1">
           <mxGeometry height="26" width="220" y="26" as="geometry" />
@@ -196,8 +196,9 @@
         <mxCell id="hr-7" parent="hr_operations" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="created_at (TIMESTAMPTZ)" vertex="1">
           <mxGeometry height="26" width="220" y="182" as="geometry" />
         </mxCell>
-        <mxCell id="hr-8" parent="hr_operations" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" value="deleted_at (TIMESTAMPTZ)" vertex="1">
-          <mxGeometry height="22" width="220" y="208" as="geometry" />
+      <mxCell id="hr-9" value="created_by (UUID) [FK]" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="hr_operations"><mxGeometry y="208" width="220" height="26" as="geometry" /></mxCell>
+<mxCell id="hr-10" value="updated_at (TIMESTAMPTZ)" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="hr_operations"><mxGeometry y="234" width="220" height="26" as="geometry" /></mxCell>
+<mxCell id="hr-8" value="deleted_at (TIMESTAMPTZ)" style="text;strokeColor=none;fillColor=#f8cecc;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;fontSize=12;" vertex="1" parent="hr_operations"><mxGeometry y="260" width="220" height="26" as="geometry" /></mxCell>
         </mxCell>
         <mxCell id="users" parent="1" style="swimlane;fontStyle=1;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="users" vertex="1">
           <mxGeometry height="260" width="220" x="690" y="200" as="geometry" />
