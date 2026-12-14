@@ -1,11 +1,15 @@
-import { NestFactory } from '@nestjs/core';
-import { AppModule } from './app.module';
+import { Module } from '@nestjs/common';
+import { DatabaseModule } from './database/database.module';
+import { OrganizationsModule } from './organizations/organizations.module';
+import { DepartmentsModule } from './departments/departments.module';
+import { PositionsModule } from './positions/positions.module';
 
-async function bootstrap() {
-  const app = await NestFactory.create(AppModule);
-  app.setGlobalPrefix('api');
-  const port = Number(process.env.API_PORT ?? 3000);
-  await app.listen(port);
-  console.log(`API started on http://localhost:${port}/api`);
-}
-bootstrap();
+@Module({
+  imports: [
+    DatabaseModule,
+    OrganizationsModule,
+    DepartmentsModule,
+    PositionsModule,
+  ],
+})
+export class AppModule {}
