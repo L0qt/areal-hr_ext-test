@@ -1,4 +1,4 @@
-import { BadRequestException, Injectable, NotFoundException } from '@nestjs/common';
+import { Injectable, NotFoundException } from '@nestjs/common';
 import { DatabaseService } from '../database/database.service';
 
 @Injectable()
@@ -32,9 +32,6 @@ export class DepartmentsService {
     name: string;
     comment?: string;
   }) {
-    if (dto.parent_id && dto.parent_id === dto.organization_id) {
-      throw new BadRequestException('Invalid parent');
-    }
     const { rows } = await this.db.query(
       `INSERT INTO departments (organization_id, parent_id, name, comment)
        VALUES ($1, $2, $3, $4)
